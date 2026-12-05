@@ -12,7 +12,7 @@ This theme is the logical extension of my desktop environment setup. If you want
 ## ✨ Features
 
 - **Flat design:** No distracting shadows or unnecessary rounding. Strict, clean and minimal.
-- **Vibrant accents:** Orange highlight (`==`), accent-colored bold and italic, violet bold-italic.
+- **Vibrant accents:** Orange highlight (`==`), accent-colored bold, green italic, violet bold-italic.
 - **Themed UI controls:** Flat, fully filled buttons (CTA blue, warning/destructive red), icon buttons, search/input fields, menus, modals and popovers use the Tokyo Night surfaces instead of Obsidian's stock gray colors.
 - **Smart Callouts:** Fully styled and adapted for both desktop and mobile. Custom tags supported.
 - **Edit = Read:** Live Preview mode is tuned to look almost indistinguishable from Reading mode.

@@ -185,8 +185,8 @@ settings:
       type: variable-themed-color
       format: hex
       opacity: false
-      default-light: '#2e7de9'
-      default-dark: '#7aa2f7'
+      default-light: '#587539'
+      default-dark: '#9ece6a'
 
     - id: bold-italic-color
       title: Bold + Italic Text
@@ -576,7 +576,7 @@ body.theme-dark {
 	--h6-color: #f7768e;
 
 	--bold-color: #7aa2f7;
-	--italic-color: #7aa2f7;
+	--italic-color: #9ece6a;
 	--bold-italic-color: #bb9af7;
 
 	--caret-color: var(--text-accent);
@@ -664,7 +664,7 @@ body.theme-light {
 	--h6-color: #f52a65;
 
 	--bold-color: #2e7de9;
-	--italic-color: #2e7de9;
+	--italic-color: #587539;
 	--bold-italic-color: #9854f1;
 
 	--caret-color: var(--text-accent);
