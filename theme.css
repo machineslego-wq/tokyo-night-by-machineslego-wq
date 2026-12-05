@@ -110,7 +110,7 @@ settings:
       format: hex
       opacity: false
       default-light: '#1b52c4'
-      default-dark: '#2ac3de'
+      default-dark: '#7dcfff'
 
     - id: hd-headings
       title: Headings (H1 – H6)
@@ -177,16 +177,16 @@ settings:
       type: variable-themed-color
       format: hex
       opacity: false
-      default-light: '#b15c00'
-      default-dark: '#ff9e64'
+      default-light: '#2e7de9'
+      default-dark: '#7aa2f7'
 
     - id: italic-color
       title: Italic Text
       type: variable-themed-color
       format: hex
       opacity: false
-      default-light: '#007197'
-      default-dark: '#2ac3de'
+      default-light: '#2e7de9'
+      default-dark: '#7aa2f7'
 
     - id: bold-italic-color
       title: Bold + Italic Text
@@ -208,8 +208,8 @@ settings:
       type: variable-themed-color
       format: hex
       opacity: false
-      default-light: '#e0af68'
-      default-dark: '#e0af68'
+      default-light: '#ff9e64'
+      default-dark: '#ff9e64'
 
     - id: mark-text-color
       title: Highlight Text Color
@@ -347,7 +347,7 @@ settings:
       type: variable-color
       format: hex
       opacity: false
-      default: '#ff9e64'
+      default: '#bb9af7'
 
     - id: user-tag-text
       title: Tag Text Color
@@ -450,14 +450,6 @@ settings:
       default-light: '#3760bf'
       default-dark: '#c0caf5'
 
-    - id: tn-button-border
-      title: Button Border
-      type: variable-themed-color
-      format: hex
-      opacity: false
-      default-light: '#b6bcd3'
-      default-dark: '#3b4261'
-
     - id: tn-button-accent-bg
       title: Accent Button Background
       description: Primary buttons (Save, Create, etc.)
@@ -473,7 +465,7 @@ settings:
       format: hex
       opacity: false
       default-light: '#1b52c4'
-      default-dark: '#2ac3de'
+      default-dark: '#7dcfff'
 
     - id: tn-button-accent-text
       title: Accent Button Text
@@ -571,7 +563,7 @@ body.theme-dark {
 	--text-faint: #565f89;
 	
 	--text-accent: #7aa2f7;
-	--text-accent-hover: #2ac3de;
+	--text-accent-hover: #7dcfff;
 	--interactive-accent: var(--text-accent);
 	--interactive-accent-hover: var(--text-accent-hover);
 	--text-on-accent: #1a1b26;
@@ -583,13 +575,13 @@ body.theme-dark {
 	--h5-color: #e0af68;
 	--h6-color: #f7768e;
 
-	--bold-color: #ff9e64;
-	--italic-color: #2ac3de;
+	--bold-color: #7aa2f7;
+	--italic-color: #7aa2f7;
 	--bold-italic-color: #bb9af7;
 
 	--caret-color: var(--text-accent);
 	--text-selection: rgba(122, 162, 247, 0.3);
-	--text-highlight-bg: #e0af68;
+	--text-highlight-bg: #ff9e64;
 	
 	--blockquote-background-color: transparent;
 	--blockquote-border-color: #bb9af7;
@@ -611,9 +603,8 @@ body.theme-dark {
 	--tn-button-bg: #292e42;
 	--tn-button-bg-hover: #3b4261;
 	--tn-button-text: #c0caf5;
-	--tn-button-border: #3b4261;
 	--tn-button-accent-bg: #7aa2f7;
-	--tn-button-accent-bg-hover: #2ac3de;
+	--tn-button-accent-bg-hover: #7dcfff;
 	--tn-button-accent-text: #1a1b26;
 	--tn-button-radius: 4px;
 
@@ -672,13 +663,13 @@ body.theme-light {
 	--h5-color: #8c6c3e;
 	--h6-color: #f52a65;
 
-	--bold-color: #b15c00;
-	--italic-color: #007197;
+	--bold-color: #2e7de9;
+	--italic-color: #2e7de9;
 	--bold-italic-color: #9854f1;
 
 	--caret-color: var(--text-accent);
 	--text-selection: rgba(46, 125, 233, 0.2);
-	--text-highlight-bg: #e0af68;
+	--text-highlight-bg: #ff9e64;
 	
 	--blockquote-background-color: transparent;
 	--blockquote-border-color: #9854f1;
@@ -700,7 +691,6 @@ body.theme-light {
 	--tn-button-bg: #d0d5e3;
 	--tn-button-bg-hover: #c4c8da;
 	--tn-button-text: #3760bf;
-	--tn-button-border: #b6bcd3;
 	--tn-button-accent-bg: #2e7de9;
 	--tn-button-accent-bg-hover: #1b52c4;
 	--tn-button-accent-text: #e1e2e7;
@@ -987,16 +977,16 @@ a.internal-link.is-unresolved,
    ========================================= */
 body {
     --tag-color: var(--user-tag-text, #1a1b26) !important;
-    --tag-background: var(--user-tag-bg, #ff9e64) !important;
+    --tag-background: var(--user-tag-bg, #bb9af7) !important;
     --tag-color-hover: var(--user-tag-text, #1a1b26) !important;
-    --tag-background-hover: var(--user-tag-bg, #ff9e64) !important;
+    --tag-background-hover: var(--user-tag-bg, #bb9af7) !important;
     --tag-border-color: transparent !important;
     --tag-radius: 15px !important;
 }
 
 a.tag {
     color: var(--user-tag-text, #1a1b26) !important;
-    background-color: var(--user-tag-bg, #ff9e64) !important;
+    background-color: var(--user-tag-bg, #bb9af7) !important;
     border-radius: 15px !important;
     padding: 4px 12px !important;
     margin: 0 6px !important;
@@ -1008,7 +998,7 @@ a.tag {
 
 .cm-s-obsidian span.cm-hashtag {
     color: var(--user-tag-text, #1a1b26) !important;
-    background-color: var(--user-tag-bg, #ff9e64) !important;
+    background-color: var(--user-tag-bg, #bb9af7) !important;
     font-weight: bold !important;
     text-decoration: none !important;
 }
@@ -1035,7 +1025,7 @@ body.is-mobile .cm-hashtag-begin,
 body.is-mobile .cm-hashtag-middle,
 body.is-mobile .cm-hashtag-end {
     color: var(--user-tag-text, #1a1b26) !important;
-    background-color: var(--user-tag-bg, #ff9e64) !important;
+    background-color: var(--user-tag-bg, #bb9af7) !important;
     border-radius: 15px !important;
 }
 
@@ -1146,16 +1136,16 @@ button:not(.clickable-icon) {
 	color: var(--tn-button-text) !important;
 	border: none !important;
 	border-radius: var(--button-radius) !important;
-	box-shadow: inset 0 0 0 1px var(--tn-button-border) !important;
+	box-shadow: none !important;
 	font-weight: var(--font-semibold);
-	transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+	transition: background-color 0.15s ease, color 0.15s ease;
 }
 
 @media (hover: hover) {
 	button:not(.clickable-icon):hover {
 		background-color: var(--tn-button-bg-hover) !important;
 		color: var(--tn-button-text) !important;
-		box-shadow: inset 0 0 0 1px var(--tn-button-accent-bg) !important;
+		box-shadow: none !important;
 	}
 }
 
@@ -1205,9 +1195,16 @@ button.mod-warning {
 }
 
 button.mod-destructive {
-	background-color: transparent !important;
-	color: var(--text-error) !important;
-	box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--text-error) 45%, transparent) !important;
+	background-color: var(--background-modifier-error) !important;
+	color: var(--text-on-accent) !important;
+	box-shadow: none !important;
+}
+
+@media (hover: hover) {
+	button.mod-destructive:hover {
+		background-color: var(--background-modifier-error-hover) !important;
+		color: var(--text-on-accent) !important;
+	}
 }
 
 /* --- КНОПКИ-ИКОНКИ --- */
@@ -1289,4 +1286,266 @@ body :is(#editingToolbarModalBar, #editingToolbarPopoverBar) button[class^="edit
    Возвращаем их, чтобы кнопки и иконки оставались круглыми/пилюлей. */
 body.is-mobile {
 	--button-radius: var(--input-radius);
+}
+
+/* =========================================
+   ПЕЧАТЬ: светлая тема, ЧБ и цветной принтер
+   ========================================= */
+
+@media print {
+    body.theme-light {
+        --background-primary: #fff;
+        --background-primary-alt: #fff;
+        --background-secondary: #fff;
+        --background-modifier-border: #000;
+        --text-normal: #000;
+        --text-muted: #111;
+        --text-faint: #333;
+        --text-accent: #000;
+        --text-accent-hover: #000;
+        --interactive-accent: #000;
+        --text-on-accent: #000;
+
+        --h1-color: #000;
+        --h2-color: #000;
+        --h3-color: #000;
+        --h4-color: #000;
+        --h5-color: #000;
+        --h6-color: #000;
+        --bold-color: #000;
+        --italic-color: #000;
+        --bold-italic-color: #000;
+
+        --blockquote-background-color: #fff;
+        --blockquote-border-color: #000;
+
+        --code-background: #f2f2f2;
+        --code-normal: #000;
+        --code-comment: #333;
+        --code-function: #000;
+        --code-keyword: #000;
+        --code-operator: #000;
+        --code-property: #000;
+        --code-punctuation: #000;
+        --code-string: #000;
+        --code-tag: #000;
+        --code-value: #000;
+        --code-important: #000;
+
+        --tag-color: #000;
+        --tag-color-hover: #000;
+        --tag-background: #fff;
+        --tag-background-hover: #fff;
+        --tag-border-color: #000;
+
+        --checkbox-color: #000;
+        --checkbox-marker-color: #fff;
+        --checkbox-border-color: #000;
+
+        --text-highlight-bg: #ff9e64;
+    }
+
+    body.theme-light,
+    body.theme-light .markdown-preview-view,
+    body.theme-light .markdown-rendered,
+    body.theme-light .print {
+        background: #fff !important;
+        color: #000 !important;
+    }
+
+    body.theme-light .markdown-rendered :is(h1, h2, h3, h4, h5, h6),
+    body.theme-light .markdown-preview-view :is(h1, h2, h3, h4, h5, h6),
+    body.theme-light .HyperMD-header {
+        color: #000 !important;
+        break-after: avoid;
+    }
+
+    body.theme-light strong,
+    body.theme-light .cm-strong,
+    body.theme-light .markdown-rendered strong,
+    body.theme-light em,
+    body.theme-light .cm-em,
+    body.theme-light .markdown-rendered em {
+        color: #000 !important;
+    }
+
+    body.theme-light a.internal-link,
+    body.theme-light a.external-link,
+    body.theme-light a.is-unresolved,
+    body.theme-light .cm-s-obsidian span.cm-link,
+    body.theme-light .cm-s-obsidian span.cm-url {
+        color: #000 !important;
+        text-decoration: underline !important;
+        text-decoration-color: #000 !important;
+    }
+
+    body.theme-light mark,
+    body.theme-light .cm-highlight {
+        background: #ff9e64 !important;
+        color: #000 !important;
+        border: 1px solid #000 !important;
+        border-radius: 2px !important;
+        padding: 0 2px !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    body.theme-light blockquote,
+    body.theme-light .HyperMD-quote,
+    body.theme-light .cm-quote {
+        background: #fff !important;
+        color: #000 !important;
+        border-left: 4px solid #000 !important;
+        padding-left: 12px !important;
+    }
+
+    body.theme-light .callout {
+        background: #fff !important;
+        color: #000 !important;
+        border: 1px solid #000 !important;
+        border-left: 4px solid #000 !important;
+        break-inside: avoid;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    body.theme-light .callout[data-callout="note"],
+    body.theme-light .callout[data-callout="info"],
+    body.theme-light .callout[data-callout="todo"] {
+        border-left-color: #7aa2f7 !important;
+    }
+
+    body.theme-light .callout[data-callout="tip"],
+    body.theme-light .callout[data-callout="hint"],
+    body.theme-light .callout[data-callout="success"],
+    body.theme-light .callout[data-callout="check"],
+    body.theme-light .callout[data-callout="done"] {
+        border-left-color: #9ece6a !important;
+    }
+
+    body.theme-light .callout[data-callout="warning"],
+    body.theme-light .callout[data-callout="caution"],
+    body.theme-light .callout[data-callout="attention"] {
+        border-left-color: #e0af68 !important;
+    }
+
+    body.theme-light .callout[data-callout="danger"],
+    body.theme-light .callout[data-callout="error"],
+    body.theme-light .callout[data-callout="bug"],
+    body.theme-light .callout[data-callout="failure"],
+    body.theme-light .callout[data-callout="fail"],
+    body.theme-light .callout[data-callout="missing"] {
+        border-left-color: #f7768e !important;
+    }
+
+    body.theme-light .callout[data-callout="quote"],
+    body.theme-light .callout[data-callout="cite"],
+    body.theme-light .callout[data-callout="abstract"],
+    body.theme-light .callout[data-callout="summary"],
+    body.theme-light .callout[data-callout="tldr"] {
+        border-left-color: #bb9af7 !important;
+    }
+
+    body.theme-light .callout-title,
+    body.theme-light .callout-title-inner,
+    body.theme-light .callout-content,
+    body.theme-light .callout-content a,
+    body.theme-light .callout strong,
+    body.theme-light .callout em,
+    body.theme-light .callout .cm-strong,
+    body.theme-light .callout .cm-em {
+        color: #000 !important;
+    }
+
+    body.theme-light .callout-icon svg {
+        stroke: #000 !important;
+    }
+
+    body.theme-light .callout mark,
+    body.theme-light .callout .cm-highlight {
+        background: #ff9e64 !important;
+        color: #000 !important;
+        border: 1px solid #000 !important;
+    }
+
+    body.theme-light .callout code,
+    body.theme-light .callout .cm-inline-code {
+        background: #f2f2f2 !important;
+        color: #000 !important;
+        border: 1px solid #000 !important;
+    }
+
+    body.theme-light pre,
+    body.theme-light code,
+    body.theme-light .HyperMD-codeblock,
+    body.theme-light .cm-block-code {
+        background: #f2f2f2 !important;
+        color: #000 !important;
+        border: 1px solid #000 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    body.theme-light pre code,
+    body.theme-light pre span,
+    body.theme-light code span {
+        color: #000 !important;
+        background: transparent !important;
+        border: none !important;
+    }
+
+    body.theme-light pre {
+        break-inside: avoid;
+    }
+
+    body.theme-light table,
+    body.theme-light th,
+    body.theme-light td {
+        background: #fff !important;
+        color: #000 !important;
+        border: 1px solid #000 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    body.theme-light th {
+        background: #eee !important;
+        font-weight: 700 !important;
+    }
+
+    body.theme-light table {
+        break-inside: avoid;
+    }
+
+    body.theme-light a.tag,
+    body.theme-light .tag,
+    body.theme-light .cm-hashtag,
+    body.theme-light .cm-hashtag-begin,
+    body.theme-light .cm-hashtag-middle,
+    body.theme-light .cm-hashtag-end {
+        color: #000 !important;
+        background: #fff !important;
+        border: 1px solid #000 !important;
+        border-radius: 4px !important;
+        padding: 0 4px !important;
+        text-decoration: none !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    body.theme-light input[type="checkbox"] {
+        border: 1px solid #000 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    body.theme-light hr {
+        border: none !important;
+        border-top: 1px solid #000 !important;
+    }
+
+    body.theme-light img {
+        max-width: 100% !important;
+        break-inside: avoid;
+    }
 }

@@ -12,11 +12,12 @@ This theme is the logical extension of my desktop environment setup. If you want
 ## ✨ Features
 
 - **Flat design:** No distracting shadows or unnecessary rounding. Strict, clean and minimal.
-- **Vibrant accents:** Highly readable highlight (`==`), expressive typography for bold, italic and bold-italic.
-- **Themed UI controls:** Buttons, icon buttons, search/input fields, menus, modals and popovers use the Tokyo Night surfaces instead of Obsidian's stock gray colors.
+- **Vibrant accents:** Orange highlight (`==`), accent-colored bold and italic, violet bold-italic.
+- **Themed UI controls:** Flat, fully filled buttons (CTA blue, warning/destructive red), icon buttons, search/input fields, menus, modals and popovers use the Tokyo Night surfaces instead of Obsidian's stock gray colors.
 - **Smart Callouts:** Fully styled and adapted for both desktop and mobile. Custom tags supported.
 - **Edit = Read:** Live Preview mode is tuned to look almost indistinguishable from Reading mode.
 - **Two modes:** Full support for both dark and light (Day) Obsidian themes.
+- **Print-ready light theme:** white background, black text and borders, underlined links, readable callouts, tables and code — both in color and grayscale.
 - **Style Settings support:** Colors, button styles and Editing Toolbar colors can be changed via GUI — no CSS editing needed. Separate pickers for dark and light modes.
 - **Editing Toolbar ready:** The [Editing Toolbar](https://github.com/PKM-er/obsidian-editing-toolbar) plugin is styled out of the box: panel, icons, hover states and dropdown menus.
 
@@ -92,7 +93,7 @@ Available settings:
 - **Tags** — background and text color of `#tags`
 - **Callouts** — 5 semantic colors (blue / green / yellow / red / purple)
 - **PDF tags** — background and text color of PDF file labels
-- **Buttons** — background, text, border, accent (CTA) colors and corner radius
+- **Buttons** — background, text, accent (CTA) colors and corner radius; warning/destructive buttons use the theme error color
 - **Editing Toolbar** — background, border, icon colors, hover tint and corner radius for the [Editing Toolbar](https://github.com/PKM-er/obsidian-editing-toolbar) plugin
 
 Search fields, inputs and search result panels follow the **Backgrounds** settings (alternate background and borders), so they stay consistent with buttons and menus.
