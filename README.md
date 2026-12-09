@@ -6,20 +6,48 @@ A strict, flat and vibrant theme for Obsidian, inspired by the **Tokyo Night** c
 
 This theme is the logical extension of my desktop environment setup. If you want your notes to look as strict as your terminal, window manager and panel — this theme is for you.
 
-![Screenshot 1](screenshots/screenshot1.png)
-![Screenshot 2](screenshots/screenshot2.png)
+![Dark and light themes](screenshots/theme-split.png)
+
+*Dark and light themes, split diagonally. Full-size: [dark](screenshots/theme-dark.png) · [light](screenshots/theme-light.png).*
 
 ## ✨ Features
 
 - **Flat design:** No distracting shadows or unnecessary rounding. Strict, clean and minimal.
-- **Vibrant accents:** Orange highlight (`==`), accent-colored bold, green italic, violet bold-italic.
+- **Vibrant accents:** Soft orange highlight (`==`), accent-colored bold, green italic, violet bold-italic.
 - **Themed UI controls:** Flat, fully filled buttons (CTA blue, warning/destructive red), icon buttons, search/input fields, menus, modals and popovers use the Tokyo Night surfaces instead of Obsidian's stock gray colors.
 - **Smart Callouts:** Fully styled and adapted for both desktop and mobile. Custom tags supported.
 - **Edit = Read:** Live Preview mode is tuned to look almost indistinguishable from Reading mode.
 - **Two modes:** Full support for both dark and light (Day) Obsidian themes.
-- **Print-ready light theme:** white background, black text and borders, underlined links, readable callouts, tables and code — both in color and grayscale.
+- **Print & PDF ready:** a dedicated `@media print` mode for monochrome laser printers — white background, black text and borders, readable callouts, weight-based bold/italic, grayscale images. Switch to the light theme before exporting.
 - **Style Settings support:** Colors, button styles and Editing Toolbar colors can be changed via GUI — no CSS editing needed. Separate pickers for dark and light modes.
 - **Editing Toolbar ready:** The [Editing Toolbar](https://github.com/PKM-er/obsidian-editing-toolbar) plugin is styled out of the box: panel, icons, hover states and dropdown menus.
+
+## 🖨️ Print & PDF
+
+The theme includes a dedicated print stylesheet built for **monochrome laser printers** — the most common type of office and home printer. It keeps PDF exports readable in pure black and white, without relying on color or heavy toner fills.
+
+**How to export:**
+
+1. Switch Obsidian to the **light** theme.
+2. Press `Ctrl+P` → **Export to PDF** (or use your system print dialog).
+3. If you print from a browser, enable **Background graphics** so gray highlights and borders are preserved.
+
+**What the print mode changes:**
+
+- white page, black text;
+- callouts keep a white background and a black border — no colored strips; the type is identified by the title and icon;
+- `==highlight==` becomes a light gray fill with a black border;
+- **bold 700 / italic 400 italic / bold-italic 700 italic** — the three styles stay distinguishable without color;
+- links are black and underlined;
+- code is black on light gray; tables get black borders and a gray header;
+- tags are white pills with black borders;
+- images are converted to grayscale;
+- math is forced to black;
+- `break-inside: avoid` on callouts, code blocks, tables and images, and `break-after: avoid` on headings, so pages break cleanly.
+
+> Printing is scoped to the light theme. Exporting from the dark theme keeps the dark/colored appearance.
+
+![Black-and-white print preview](screenshots/theme-print-bw.png)
 
 ## 📦 Installation
 
@@ -98,7 +126,7 @@ Available settings:
 
 Search fields, inputs and search result panels follow the **Backgrounds** settings (alternate background and borders), so they stay consistent with buttons and menus.
 
-Changes are applied immediately. All default values match the original Tokyo Night palette.
+Changes are applied immediately. All defaults stay within the Tokyo Night palette; the highlight uses a softer orange (`#e29669`) for comfortable contrast.
 
 > **Editing Toolbar note:** the theme intentionally overrides the plugin's own *Toolbar Background* and *Toolbar Icon Color* settings so the toolbar matches the theme. Change them in **Style Settings → Tokyo Night Theme → Editing Toolbar** instead.
 
