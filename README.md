@@ -139,6 +139,7 @@ If you don't want to use Style Settings, you can still edit `theme.css` directly
 - **Manual installation:** Download the latest `theme.css` and `manifest.json` from the repository and replace the existing files in `.obsidian/themes/tokyo-night-by-machineslego-wq/`. Restart Obsidian or use the command palette (`Ctrl+P`) → **Reload app without saving**.
 - **BRAT:** BRAT checks for updates automatically. You can also trigger a manual check in **Settings → BRAT**.
 - **GitHub Releases:** Download the new `.zip` from the releases page and extract it over the existing folder, replacing the old files.
+- **Release notes:** see [RELEASE.md](./RELEASE.md).
 
 ## 🔗 Related projects
 
