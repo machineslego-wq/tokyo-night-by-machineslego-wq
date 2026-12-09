@@ -208,8 +208,8 @@ settings:
       type: variable-themed-color
       format: hex
       opacity: false
-      default-light: '#ff9e64'
-      default-dark: '#ff9e64'
+      default-light: '#e29669'
+      default-dark: '#e29669'
 
     - id: mark-text-color
       title: Highlight Text Color
@@ -261,7 +261,7 @@ settings:
       type: variable-themed-color
       format: hex
       opacity: false
-      default-light: '#848cb5'
+      default-light: '#565f89'
       default-dark: '#565f89'
 
     - id: code-function
@@ -581,7 +581,7 @@ body.theme-dark {
 
 	--caret-color: var(--text-accent);
 	--text-selection: rgba(122, 162, 247, 0.3);
-	--text-highlight-bg: #ff9e64;
+	--text-highlight-bg: #e29669;
 	
 	--blockquote-background-color: transparent;
 	--blockquote-border-color: #bb9af7;
@@ -669,14 +669,14 @@ body.theme-light {
 
 	--caret-color: var(--text-accent);
 	--text-selection: rgba(46, 125, 233, 0.2);
-	--text-highlight-bg: #ff9e64;
+	--text-highlight-bg: #e29669;
 	
 	--blockquote-background-color: transparent;
 	--blockquote-border-color: #9854f1;
 
 	--code-background: #d0d5e3;
 	--code-normal: #3760bf;
-	--code-comment: #848cb5;
+	--code-comment: #565f89;
 	--code-function: #2e7de9;
 	--code-keyword: #9854f1;
 	--code-operator: #007197;
@@ -789,6 +789,28 @@ em strong,
 	text-shadow: 0px 0px 2px rgba(187, 154, 247, 0.4);
 }
 
+/* --- Светлая тема: различаем начертания весом, без свечения --- */
+body.theme-light strong,
+body.theme-light .cm-strong {
+	font-weight: 700 !important;
+	font-style: normal !important;
+}
+
+body.theme-light em,
+body.theme-light .cm-em {
+	font-weight: 400 !important;
+	font-style: italic !important;
+}
+
+body.theme-light strong em,
+body.theme-light em strong,
+body.theme-light .cm-strong.cm-em,
+body.theme-light .cm-em.cm-strong {
+	font-weight: 700 !important;
+	font-style: italic !important;
+	text-shadow: none !important;
+}
+
 /* --- Выделение маркером (==) --- */
 mark {
 	background-color: var(--text-highlight-bg, #e0af68) !important;
@@ -840,6 +862,19 @@ mark {
 .markdown-source-view.mod-cm6 .cm-line.cm-quote {
 	padding-left: 12px !important;
 	padding-right: 12px !important;
+}
+
+/* Светлая тема: цитата не должна растворяться на фиолетовом тинте */
+body.theme-light .markdown-rendered blockquote,
+body.theme-light .markdown-source-view.mod-cm6 .cm-quote {
+	color: #2f3f6e;
+}
+
+body.theme-light .markdown-rendered blockquote em,
+body.theme-light .markdown-rendered blockquote strong,
+body.theme-light .markdown-source-view.mod-cm6 .cm-quote .cm-em,
+body.theme-light .markdown-source-view.mod-cm6 .cm-quote .cm-strong {
+	color: inherit !important;
 }
 
 .cm-s-obsidian span.cm-highlight {
@@ -896,6 +931,61 @@ mark {
 }
 .callout-title { font-weight: 700; font-size: 1.05em; }
 .callout-icon svg { stroke: var(--text-on-accent) !important; }
+
+/* --- Светлая тема: тёмный текст на пастельных callout'ах --- */
+body.theme-light .callout,
+body.theme-light .callout-title,
+body.theme-light .callout-title-inner,
+body.theme-light .callout-content,
+body.theme-light .callout-content a {
+	color: #2a3a5a !important;
+}
+
+body.theme-light .callout-icon svg {
+	stroke: #2a3a5a !important;
+}
+
+/* --- Тёмная тема: тоже не чистый чёрный, а мягкий тёмно-синий --- */
+body.theme-dark .callout,
+body.theme-dark .callout-title,
+body.theme-dark .callout-title-inner,
+body.theme-dark .callout-content,
+body.theme-dark .callout-content a {
+	color: #202a44 !important;
+}
+
+body.theme-dark .callout-icon svg {
+	stroke: #202a44 !important;
+}
+
+body.theme-dark .callout mark,
+body.theme-dark .callout .cm-highlight,
+body.theme-dark .callout code,
+body.theme-dark .callout .cm-inline-code {
+	color: #202a44 !important;
+}
+
+/* В светлой теме внутри callout'ов достаточно цвета и начертания */
+body.theme-light .callout strong,
+body.theme-light .callout .cm-strong {
+	font-weight: 700 !important;
+}
+
+body.theme-light .callout em,
+body.theme-light .callout .cm-em {
+	font-weight: 400 !important;
+	font-style: italic !important;
+	text-decoration: none !important;
+}
+
+body.theme-light .callout strong em,
+body.theme-light .callout em strong,
+body.theme-light .callout .cm-strong.cm-em,
+body.theme-light .callout .cm-em.cm-strong {
+	font-weight: 700 !important;
+	font-style: italic !important;
+	text-decoration: none !important;
+}
 
 /* --- ФИКС ЖИРНОГО И КУРСИВА В CALLOUTS --- */
 .callout strong, 
@@ -1342,7 +1432,7 @@ body.is-mobile {
         --checkbox-marker-color: #fff;
         --checkbox-border-color: #000;
 
-        --text-highlight-bg: #ff9e64;
+        --text-highlight-bg: #e6e6e6;
     }
 
     body.theme-light,
@@ -1360,13 +1450,41 @@ body.is-mobile {
         break-after: avoid;
     }
 
+    /* В ЧБ цвет не помогает — различаем начертанием и весом */
     body.theme-light strong,
+    body.theme-light b,
     body.theme-light .cm-strong,
-    body.theme-light .markdown-rendered strong,
+    body.theme-light .markdown-rendered strong {
+        color: #000 !important;
+        font-weight: 700 !important;
+        font-style: normal !important;
+        text-shadow: none !important;
+    }
+
     body.theme-light em,
+    body.theme-light i,
     body.theme-light .cm-em,
     body.theme-light .markdown-rendered em {
         color: #000 !important;
+        font-weight: 400 !important;
+        font-style: italic !important;
+        text-decoration: none !important;
+        text-shadow: none !important;
+    }
+
+    body.theme-light strong em,
+    body.theme-light em strong,
+    body.theme-light b em,
+    body.theme-light em b,
+    body.theme-light .cm-strong.cm-em,
+    body.theme-light .cm-em.cm-strong,
+    body.theme-light .markdown-rendered strong em,
+    body.theme-light .markdown-rendered em strong {
+        color: #000 !important;
+        font-weight: 700 !important;
+        font-style: italic !important;
+        text-decoration: none !important;
+        text-shadow: none !important;
     }
 
     body.theme-light a.internal-link,
@@ -1381,7 +1499,7 @@ body.is-mobile {
 
     body.theme-light mark,
     body.theme-light .cm-highlight {
-        background: #ff9e64 !important;
+        background: #e6e6e6 !important;
         color: #000 !important;
         border: 1px solid #000 !important;
         border-radius: 2px !important;
@@ -1409,45 +1527,13 @@ body.is-mobile {
         print-color-adjust: exact;
     }
 
-    body.theme-light .callout[data-callout="note"],
-    body.theme-light .callout[data-callout="info"],
-    body.theme-light .callout[data-callout="todo"] {
-        border-left-color: #7aa2f7 !important;
-    }
-
-    body.theme-light .callout[data-callout="tip"],
-    body.theme-light .callout[data-callout="hint"],
-    body.theme-light .callout[data-callout="success"],
-    body.theme-light .callout[data-callout="check"],
-    body.theme-light .callout[data-callout="done"] {
-        border-left-color: #9ece6a !important;
-    }
-
-    body.theme-light .callout[data-callout="warning"],
-    body.theme-light .callout[data-callout="caution"],
-    body.theme-light .callout[data-callout="attention"] {
-        border-left-color: #e0af68 !important;
-    }
-
-    body.theme-light .callout[data-callout="danger"],
-    body.theme-light .callout[data-callout="error"],
-    body.theme-light .callout[data-callout="bug"],
-    body.theme-light .callout[data-callout="failure"],
-    body.theme-light .callout[data-callout="fail"],
-    body.theme-light .callout[data-callout="missing"] {
-        border-left-color: #f7768e !important;
-    }
-
-    body.theme-light .callout[data-callout="quote"],
-    body.theme-light .callout[data-callout="cite"],
-    body.theme-light .callout[data-callout="abstract"],
-    body.theme-light .callout[data-callout="summary"],
-    body.theme-light .callout[data-callout="tldr"] {
-        border-left-color: #bb9af7 !important;
-    }
-
+    /* В ЧБ тип callout'а читается по заголовку и иконке, а не по цвету */
     body.theme-light .callout-title,
-    body.theme-light .callout-title-inner,
+    body.theme-light .callout-title-inner {
+        color: #000 !important;
+        font-weight: 700 !important;
+    }
+
     body.theme-light .callout-content,
     body.theme-light .callout-content a,
     body.theme-light .callout strong,
@@ -1463,7 +1549,7 @@ body.is-mobile {
 
     body.theme-light .callout mark,
     body.theme-light .callout .cm-highlight {
-        background: #ff9e64 !important;
+        background: #e6e6e6 !important;
         color: #000 !important;
         border: 1px solid #000 !important;
     }
@@ -1535,6 +1621,7 @@ body.is-mobile {
 
     body.theme-light input[type="checkbox"] {
         border: 1px solid #000 !important;
+        accent-color: #000 !important;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
     }
@@ -1547,5 +1634,15 @@ body.is-mobile {
     body.theme-light img {
         max-width: 100% !important;
         break-inside: avoid;
+        filter: grayscale(1) !important;
+    }
+
+    body.theme-light .math,
+    body.theme-light .math *,
+    body.theme-light .katex,
+    body.theme-light .katex *,
+    body.theme-light mjx-container,
+    body.theme-light mjx-container * {
+        color: #000 !important;
     }
 }
