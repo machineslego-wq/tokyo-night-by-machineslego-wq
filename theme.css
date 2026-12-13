@@ -896,6 +896,12 @@ body.theme-light .markdown-source-view.mod-cm6 .cm-quote .cm-strong {
 	border-left: none !important;
 }
 
+/* Вложенный callout: lighten-блендинг осветлял тёмный текст поверх родительской плашки */
+.callout .callout {
+	mix-blend-mode: normal;
+	background-image: linear-gradient(rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.08));
+}
+
 .callout[data-callout="note"],
 .callout[data-callout="info"],
 .callout[data-callout="todo"] { --callout-color: var(--user-callout-blue, 122, 162, 247); }
