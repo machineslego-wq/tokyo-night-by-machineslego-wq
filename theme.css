@@ -363,14 +363,14 @@ settings:
       collapsed: true
 
     - id: user-callout-blue
-      title: Blue Callouts (note, info, todo)
+      title: Blue Callouts (note, info, todo, question)
       type: variable-color
       format: rgb-values
       opacity: false
       default: '#7aa2f7'
 
     - id: user-callout-green
-      title: Green Callouts (tip, success, done)
+      title: Green Callouts (tip, success, done, important)
       type: variable-color
       format: rgb-values
       opacity: false
@@ -391,7 +391,7 @@ settings:
       default: '#f7768e'
 
     - id: user-callout-purple
-      title: Purple Callouts (quote, cite, abstract)
+      title: Purple Callouts (quote, cite, abstract, example)
       type: variable-color
       format: rgb-values
       opacity: false
@@ -922,6 +922,16 @@ body.theme-light .markdown-source-view.mod-cm6 .cm-quote .cm-strong {
 .callout[data-callout="abstract"],
 .callout[data-callout="summary"],
 .callout[data-callout="tldr"] { --callout-color: var(--user-callout-purple, 187, 154, 247); }
+
+/* Алиасы Obsidian, для которых в теме не был задан цвет:
+   без него не применялся фон, а текст оставался тёмным */
+.callout[data-callout="question"],
+.callout[data-callout="help"],
+.callout[data-callout="faq"] { --callout-color: var(--user-callout-blue, 122, 162, 247); }
+
+.callout[data-callout="important"] { --callout-color: var(--user-callout-green, 158, 206, 106); }
+
+.callout[data-callout="example"] { --callout-color: var(--user-callout-purple, 187, 154, 247); }
 
 .callout, 
 .callout-title, 
