@@ -1,77 +1,61 @@
-# Tokyo Night for Obsidian — 1.4.0
+# Tokyo Night for Obsidian — 1.4.1
 
 **English** | [Русский](#русский)
 
-Released: 2026-12-09 · Minimum Obsidian version: 1.12.7
+Released: 2026-12-15 · Minimum Obsidian version: 1.12.7
 
 ---
 
 ## English
 
-### Highlights
+### Obsidian 1.15.1 compatibility
 
-- **Monochrome print & PDF mode.** A dedicated `@media print` stylesheet built for **monochrome laser printers** — the most common type of office and home printer. It keeps PDF exports readable in pure black and white without relying on color or heavy toner fills.
-- **Readable light theme.** Callout text is now dark enough on pastel fills, quote and code-comment contrast is fixed, and bold / italic / bold-italic are differentiated by weight in light mode.
-- **Softer callout text in both themes.** `#2a3a5a` on light callouts and `#202a44` on dark callouts instead of near-black.
-- **Soft orange highlight.** Both themes now use `#e29669` for `==highlight==` — calmer than the old bright orange, but still in the Tokyo Night family.
-- **New previews.** Full-note dark/light screenshots, a diagonal dark/light split preview, and a complete black-and-white print page.
+Obsidian 1.15.1 introduced a new UI styling system with additional CSS variables:
 
-### Print & PDF
+- `--color-base-00 … --color-base-100` — new base palette used by updated UI components;
+- `--color-secondary-2 … --color-secondary-6` — derived mobile surfaces for menus and settings;
+- separate variables for menus, modals, settings cards, dropdowns, form fields and mobile toolbars.
 
-1. Switch Obsidian to the **light** theme.
-2. Press `Ctrl+P` → **Export to PDF**.
-3. If you print from a browser, enable **Background graphics** so gray highlights and borders are preserved.
+The theme now maps all of these variables to the Tokyo Night palette for both dark and light modes:
 
-What the print mode does:
+- mobile bottom-sheet menus and their dividers use Tokyo Night surfaces;
+- settings cards, dropdowns and search fields are no longer neutral gray;
+- hover/active states, floating toolbars and header buttons use the theme accent tint;
+- accent variables (`--color-accent`, `--color-accent-hsl`, `--interactive-accent-hsl`) now follow the theme accent;
+- mobile-specific overrides (`body.theme-dark.is-mobile` / `body.theme-light.is-mobile`) take precedence over Obsidian's `.is-mobile.theme-dark` rules.
 
-- callouts keep a white background and a black border — type is identified by the title and icon;
-- `==highlight==` becomes a light gray fill with a black border;
-- **bold 700 / italic 400 italic / bold-italic 700 italic** — the styles stay distinguishable without color;
-- links are black and underlined;
-- code is black on light gray; tables get black borders and a gray header;
-- tags are white pills with black borders; images are grayscale; math is black;
-- `break-inside: avoid` on callouts, code blocks, tables and images, and `break-after: avoid` on headings.
-
-> Printing is scoped to the light theme. Exporting from the dark theme keeps the dark/colored appearance.
+Note content, callouts, highlights and the black-and-white print mode are unchanged.
 
 ### Update
 
 - **Manual:** replace `theme.css` and `manifest.json` in `.obsidian/themes/tokyo-night-by-machineslego-wq/`.
 - **BRAT:** check for updates in the BRAT panel.
-- **GitHub Releases:** download the `1.4.0` ZIP from the releases page.
+- **GitHub Releases:** download the `1.4.1` ZIP from the releases page.
 
 ---
 
 ## Русский
 
-### Главное
+### Совместимость с Obsidian 1.15.1
 
-- **ЧБ-режим печати и PDF.** Отдельный `@media print`-стиль для **монохромных лазерных принтеров** — самого распространённого типа офисной и домашней техники. PDF остаётся читаемым в чистом ЧБ и не зависит от цвета или тяжёлых заливок тонером.
-- **Читаемая светлая тема.** Текст callout'ов теперь достаточно тёмный на пастельных плашках, исправлен контраст цитат и комментариев в коде, а bold / italic / bold-italic различаются весом и наклоном.
-- **Мягкий текст callout'ов в обеих темах.** `#2a3a5a` на светлых callout'ах и `#202a44` на тёмных вместо почти чёрного.
-- **Мягкий оранжевый маркер.** В обеих темах `==выделение==` использует `#e29669` — спокойнее прежнего яркого оранжевого, но всё ещё в палитре Tokyo Night.
-- **Новые превью.** Полные скриншоты тёмной и светлой темы, диагональное превью и полная ЧБ-страница печати.
+В Obsidian 1.15.1 появилась новая система стилей с дополнительными CSS-переменными:
 
-### Печать и PDF
+- `--color-base-00 … --color-base-100` — новая базовая палитра для обновлённых элементов интерфейса;
+- `--color-secondary-2 … --color-secondary-6` — производные мобильные поверхности для меню и настроек;
+- отдельные переменные для меню, модальных окон, карточек настроек, дропдаунов, полей ввода и мобильных панелей.
 
-1. Переключите Obsidian в **светлую** тему.
-2. Нажмите `Ctrl+P` → **Export to PDF**.
-3. Если печатаете из браузера, включите **Background graphics**, чтобы сохранились серые заливки и рамки.
+Теперь тема переопределяет все эти переменные под палитру Tokyo Night для тёмного и светлого режимов:
 
-Что делает print-режим:
+- нижние мобильные меню и разделители используют поверхности Tokyo Night;
+- карточки настроек, дропдауны и поля поиска больше не серые;
+- hover/active-состояния, плавающие панели и кнопки в шапке используют акцентный оттенок темы;
+- акцентные переменные (`--color-accent`, `--color-accent-hsl`, `--interactive-accent-hsl`) теперь соответствуют акценту темы;
+- мобильные переопределения (`body.theme-dark.is-mobile` / `body.theme-light.is-mobile`) перебивают правила Obsidian `.is-mobile.theme-dark` по специфичности.
 
-- callout'ы: белый фон и чёрная рамка, тип определяется заголовком и иконкой;
-- `==выделение==` — светло-серая заливка с чёрной рамкой;
-- **bold 700 / italic 400 italic / bold-italic 700 italic** — стили различимы без цвета;
-- ссылки чёрные и подчёркнутые;
-- код чёрный на светло-сером; таблицы с чёрными линиями и серой шапкой;
-- теги — белые «таблетки» с чёрной рамкой; картинки в grayscale; математика чёрная;
-- `break-inside: avoid` для callout'ов, блоков кода, таблиц и картинок, `break-after: avoid` для заголовков.
-
-> Печать рассчитана на светлую тему. При экспорте из тёмной темы сохранится тёмное/цветное оформление.
+Контент заметок, callout'ы, маркер и ЧБ-режим печати не изменились.
 
 ### Обновление
 
 - **Вручную:** замените `theme.css` и `manifest.json` в `.obsidian/themes/tokyo-night-by-machineslego-wq/`.
 - **BRAT:** проверьте обновления в панели BRAT.
-- **GitHub Releases:** скачайте ZIP версии `1.4.0` со страницы релизов.
+- **GitHub Releases:** скачайте ZIP версии `1.4.1` со страницы релизов.

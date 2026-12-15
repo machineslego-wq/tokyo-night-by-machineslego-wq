@@ -1395,6 +1395,150 @@ body.is-mobile {
 }
 
 /* =========================================
+   10. OBSIDIAN 1.15+ UI SURFACES / BASE PALETTE
+   ========================================= */
+
+/* Новые версии Obsidian используют --color-base-* и отдельные
+   переменные для меню, настроек и мобильных поверхностей.
+   На мобиле .is-mobile.theme-dark/light перекрывает часть переменных
+   более высокой специфичностью — поэтому дублируем их на body.theme-*.is-mobile. */
+
+body.theme-dark,
+body.theme-dark.is-mobile {
+	--color-base-00: #1a1b26;
+	--color-base-05: #1c1e2b;
+	--color-base-10: #1f2335;
+	--color-base-20: #24283b;
+	--color-base-25: #292e42;
+	--color-base-30: #3b4261;
+	--color-base-35: #414868;
+	--color-base-40: #545c7e;
+	--color-base-50: #565f89;
+	--color-base-60: #737aa2;
+	--color-base-70: #a9b1d6;
+	--color-base-80: #b4bde0;
+	--color-base-90: #c0caf5;
+	--color-base-100: #c0caf5;
+
+	--color-secondary-2: #1f2335;
+	--color-secondary-3: #24283b;
+	--color-secondary-4: #292e42;
+	--color-secondary-5: #3b4261;
+	--color-secondary-6: #414868;
+
+	--accent-h: 221;
+	--accent-s: 89%;
+	--accent-l: 72%;
+	--color-accent: #7aa2f7;
+	--color-accent-1: #7dcfff;
+	--color-accent-2: #7dcfff;
+	--color-accent-hsl: 221, 89%, 72%;
+	--interactive-accent-hsl: 221, 89%, 72%;
+
+	--menu-background: var(--background-secondary);
+	--menu-border-color: var(--background-modifier-border);
+	--menu-divider-color: var(--background-modifier-border-hover);
+	--menu-shadow: none;
+	--modal-background: var(--background-primary);
+	--modal-border-color: var(--background-modifier-border);
+	--settings-background: var(--background-secondary);
+	--setting-items-background: var(--background-primary-alt);
+	--setting-items-border-color: var(--background-modifier-border);
+	--setting-items-divider-color: var(--background-modifier-border);
+	--dropdown-background: var(--tn-button-bg);
+	--dropdown-background-hover: var(--tn-button-bg-hover);
+	--touch-background: var(--background-primary-alt);
+	--raised-background: var(--background-primary-alt);
+}
+
+body.theme-light,
+body.theme-light.is-mobile {
+	--color-base-00: #e1e2e7;
+	--color-base-05: #e9e9ed;
+	--color-base-10: #d0d5e3;
+	--color-base-20: #c4c8da;
+	--color-base-25: #b6bcd3;
+	--color-base-30: #a8aecb;
+	--color-base-35: #8c94b8;
+	--color-base-40: #848cb5;
+	--color-base-50: #737aa2;
+	--color-base-60: #6172b0;
+	--color-base-70: #4f5f9e;
+	--color-base-80: #3f56a0;
+	--color-base-90: #3760bf;
+	--color-base-100: #1a1b26;
+
+	--color-secondary-2: #d0d5e3;
+	--color-secondary-3: #c4c8da;
+	--color-secondary-4: #d0d5e3;
+	--color-secondary-5: #c4c8da;
+	--color-secondary-6: #b6bcd3;
+
+	--accent-h: 215;
+	--accent-s: 81%;
+	--accent-l: 55%;
+	--color-accent: #2e7de9;
+	--color-accent-1: #1b52c4;
+	--color-accent-2: #1b52c4;
+	--color-accent-hsl: 215, 81%, 55%;
+	--interactive-accent-hsl: 215, 81%, 55%;
+
+	--menu-background: var(--background-secondary);
+	--menu-border-color: var(--background-modifier-border);
+	--menu-divider-color: var(--background-modifier-border-hover);
+	--menu-shadow: none;
+	--modal-background: var(--background-primary);
+	--modal-border-color: var(--background-modifier-border);
+	--settings-background: var(--background-secondary);
+	--setting-items-background: var(--background-primary-alt);
+	--setting-items-border-color: var(--background-modifier-border);
+	--setting-items-divider-color: var(--background-modifier-border);
+	--dropdown-background: var(--tn-button-bg);
+	--dropdown-background-hover: var(--tn-button-bg-hover);
+	--touch-background: var(--background-primary-alt);
+	--raised-background: var(--background-primary-alt);
+}
+
+body.theme-dark.is-mobile {
+	--interactive-normal: var(--tn-button-bg);
+	--interactive-hover: var(--tn-button-bg-hover);
+	--background-modifier-form-field: var(--background-primary-alt);
+	--background-modifier-form-field-hover: var(--background-modifier-border);
+	--background-modifier-hover: rgba(122, 162, 247, 0.12);
+	--background-modifier-active-hover: rgba(122, 162, 247, 0.2);
+	--modal-background: var(--background-primary);
+	--settings-background: var(--background-secondary);
+	--mobile-sidebar-background: var(--background-secondary);
+	--search-result-background: var(--background-primary-alt);
+	--menu-divider-color: var(--background-modifier-border-hover);
+	--setting-items-background: var(--background-primary-alt);
+}
+
+body.theme-light.is-mobile {
+	--interactive-normal: var(--tn-button-bg);
+	--interactive-hover: var(--tn-button-bg-hover);
+	--background-modifier-form-field: var(--background-primary-alt);
+	--background-modifier-form-field-hover: var(--background-modifier-border);
+	--background-modifier-hover: rgba(46, 125, 233, 0.12);
+	--background-modifier-active-hover: rgba(46, 125, 233, 0.18);
+	--modal-background: var(--background-primary);
+	--settings-background: var(--background-secondary);
+	--mobile-sidebar-background: var(--background-secondary);
+	--search-result-background: var(--background-primary-alt);
+	--menu-divider-color: var(--background-modifier-border-hover);
+	--setting-items-background: var(--background-primary-alt);
+}
+
+body.theme-dark.is-mobile .menu,
+body.theme-light.is-mobile .menu {
+	--interactive-normal: var(--tn-button-bg);
+	--interactive-hover: var(--tn-button-bg-hover);
+	--dropdown-background: var(--tn-button-bg);
+	--dropdown-background-hover: var(--tn-button-bg-hover);
+	--background-modifier-form-field: var(--background-primary-alt);
+}
+
+/* =========================================
    ПЕЧАТЬ: светлая тема, ЧБ и цветной принтер
    ========================================= */
 
