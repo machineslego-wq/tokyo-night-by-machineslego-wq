@@ -26,6 +26,11 @@ The theme now maps all of these variables to the Tokyo Night palette for both da
 
 Note content, callouts, highlights and the black-and-white print mode are unchanged.
 
+### Also included in this release
+
+- restored backgrounds for the `question`, `help`, `faq`, `important` and `example` callout aliases;
+- fixed nested callouts in the dark theme so their text stays readable.
+
 ### Update
 
 - **Manual:** replace `theme.css` and `manifest.json` in `.obsidian/themes/tokyo-night-by-machineslego-wq/`.
@@ -53,6 +58,11 @@ Note content, callouts, highlights and the black-and-white print mode are unchan
 - мобильные переопределения (`body.theme-dark.is-mobile` / `body.theme-light.is-mobile`) перебивают правила Obsidian `.is-mobile.theme-dark` по специфичности.
 
 Контент заметок, callout'ы, маркер и ЧБ-режим печати не изменились.
+
+### Также вошло в релиз
+
+- восстановлены фоны для алиасов callout'ов `question`, `help`, `faq`, `important` и `example`;
+- исправлены вложенные callout'ы в тёмной теме, чтобы их текст оставался читаемым.
 
 ### Обновление
 
